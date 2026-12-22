@@ -112,7 +112,7 @@ namespace LiquidityTradingClient.Containers.Main.TradePlan
                 WhalesIntent = radioButtonUp9.Checked ? LiquidityTrendType.UP : (radioButtonNeutral9.Checked ? LiquidityTrendType.NEUTRAL : LiquidityTrendType.DOWN)
             };
 
-            plan.Name = comboBoxPlan.Text != "" ? comboBoxPlan.Text : $"{comboBoxSignalType.Text}_{(radioButtonSell.Checked ? "BUY" : "SELL")}_{_tradePlans.Count + 1}";
+            plan.Name = comboBoxPlan.Text != "" ? comboBoxPlan.Text : $"{comboBoxSignalType.Text}_{(radioButtonBuy.Checked ? "BUY" : "SELL")}_{_tradePlans.Count + 1}";
             plan.MarketAnalysis = analysis;
             plan.SignalType = (LiquiditySignalType)comboBoxSignalType.SelectedIndex;
             plan.TradeDuration = radioButtonShort1.Checked ? LiquidityTradeDuration.SHORT : (radioButtonMid1.Checked ? LiquidityTradeDuration.MID : LiquidityTradeDuration.LONG);
@@ -346,12 +346,13 @@ namespace LiquidityTradingClient.Containers.Main.TradePlan
             indicator += (int)plan.MarketAnalysis.BBDeviation * 2;
             indicator += (int)plan.MarketAnalysis.SimilarCase * 4;
             indicator += (int)plan.MarketAnalysis.NewsEvents * 2;
+            indicator += (int)plan.MarketAnalysis.WhalesIntent * 2;
 
             if (indicator >= 8 && indicator < 15)
                 _marketTrend = LiquidityMarketTrend.UP_TREND;
             else if (indicator >= 15)
                 _marketTrend = LiquidityMarketTrend.STRONG_UP_TREND;
-            else if (indicator <= -8 && indicator > 15)
+            else if (indicator <= -8 && indicator > -15)
                 _marketTrend = LiquidityMarketTrend.DOWN_TREND;
             else if (indicator <= -15)
                 _marketTrend = LiquidityMarketTrend.STRONG_DOWN_TREND;

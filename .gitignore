@@ -4,3 +4,4 @@
 **/.vs/*
 **/packages/*
 /binDebug
+settings.ini
