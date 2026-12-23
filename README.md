@@ -7,10 +7,6 @@ The client is a front end for a separate **Liquidity Trading server**, which is 
 > **Warning:** this application works with live exchange accounts. Spot, margin and futures orders, transfers and withdrawals are sent as soon as you click the button, without a confirmation prompt. Running scripts can also place orders.
 
 
-**Trade Plan:** market analysis, trade details and the scored checklist
-
-![Trade Plan tab with market analysis inputs, trade details and a trade score](images/3.png)
-
 **Manual Trade:** positions, open orders, trade history and the futures order panel
 
 ![Manual Trade tab with positions, open orders, trade history and the futures order panel](images/2.png)
@@ -18,6 +14,10 @@ The client is a front end for a separate **Liquidity Trading server**, which is 
 **Auto Trade:** the execution script list and script editor
 
 ![Auto Trade tab with the execution script editor open](images/1.png)
+
+**Trade Plan:** market analysis, trade details and the scored checklist
+
+![Trade Plan tab with market analysis inputs, trade details and a trade score](images/3.png)
 
 
 ## Features
