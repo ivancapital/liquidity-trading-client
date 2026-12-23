@@ -6,19 +6,6 @@ The client is a front end for a separate **Liquidity Trading server**, which is 
 
 > **Warning:** this application works with live exchange accounts. Spot, margin and futures orders, transfers and withdrawals are sent as soon as you click the button, without a confirmation prompt. Running scripts can also place orders.
 
-## Features
-
-| Tab | What it does |
-| --- | --- |
-| **Mental Training** | Slideshow of trading-discipline reminders. |
-| **Trade Plan** | Record market analysis, entry, take profit, stop loss and size, then answer a weighted checklist to get a trade score and a sizing suggestion. Plans are kept in memory only and are lost when the app closes. |
-| **Discover** | Run condition scripts against selected symbols at an interval and list the matches, with optional desktop notifications. |
-| **Manual Trade** | Trade futures, spot and isolated margin. View positions, open orders and trade history, set TP/SL and leverage, calculate position size, transfer and withdraw funds, and borrow or repay margin. |
-| **Auto Trade** | Create, run and stop execution scripts on the server. View their logs and trades, and edit the variables of a running script. |
-
-A side panel lists all symbols, with search, favorites and marked symbols with notes. For Binance accounts it also shows open interest value (in millions) and the number of daily candles available, up to the API's default limit.
-
-### Screenshots
 
 **Trade Plan:** market analysis, trade details and the scored checklist
 
@@ -31,6 +18,19 @@ A side panel lists all symbols, with search, favorites and marked symbols with n
 **Auto Trade:** the execution script list and script editor
 
 ![Auto Trade tab with the execution script editor open](images/1.png)
+
+
+## Features
+
+| Tab | What it does |
+| --- | --- |
+| **Mental Training** | Slideshow of trading-discipline reminders. |
+| **Trade Plan** | Record market analysis, entry, take profit, stop loss and size, then answer a weighted checklist to get a trade score and a sizing suggestion. Plans are kept in memory only and are lost when the app closes. |
+| **Discover** | Run condition scripts against selected symbols at an interval and list the matches, with optional desktop notifications. |
+| **Manual Trade** | Trade futures, spot and isolated margin. View positions, open orders and trade history, set TP/SL and leverage, calculate position size, transfer and withdraw funds, and borrow or repay margin. |
+| **Auto Trade** | Create, run and stop execution scripts on the server. View their logs and trades, and edit the variables of a running script. |
+
+A side panel lists all symbols, with search, favorites and marked symbols with notes. For Binance accounts it also shows open interest value (in millions) and the number of daily candles available, up to the API's default limit.
 
 ### Exchanges
 
